@@ -2,6 +2,7 @@
 
 Version history for the Madabina application.
 
+- [Madabina v2.9.3](./v2.9.3.md)
 - [Madabina v2.9.2](./v2.9.2.md)
 - [Madabina v2.9.1](./v2.9.1.md)
 - [Madabina v2.9.0](./v2.9.0.md)
